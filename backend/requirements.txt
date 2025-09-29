@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+librosa
+pretty_midi
+pydub
+python-multipart
